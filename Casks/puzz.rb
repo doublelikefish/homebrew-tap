@@ -1,9 +1,9 @@
 cask "puzz" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.6"
-  sha256 arm:   "06c85bdf3820d0f26a2467807f1c19fd431692a449a4f56835618bd2303024e8",
-         intel: "34567124f017c6e282bb9b349bd1ca8276c9279c98ff0926a04310fe956cfea1"
+  version "0.2.7"
+  sha256 arm:   "70e2898babfd2bdbf3e2dac91f3eede79dcb9c2ef5711f7c20a2129321cb5615",
+         intel: "0dd087d8b07d71344da66c0cf9919da54955bb8173aa4e0830f4a65b79b56c88"
 
   url "https://github.com/doublelikefish/Puzz/releases/download/v#{version}/Puzz-#{version}-#{arch}.zip"
   name "Puzz"
