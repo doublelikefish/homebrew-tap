@@ -4,7 +4,7 @@ This is a third-party Homebrew tap maintained by [doublelikefish](https://github
 
 ## Puzz
 
-[Puzz](https://github.com/doublelikefish/Puzz) is a native macOS menu bar app for inspecting disk usage and cleaning eligible caches. The [cask](Casks/puzz.rb) downloads the matching Intel or Apple silicon ZIP directly from the [v0.2.4 GitHub pre-release](https://github.com/doublelikefish/Puzz/releases/tag/v0.2.4) and checks its SHA-256.
+[Puzz](https://github.com/doublelikefish/Puzz) is a native macOS menu bar app for inspecting disk usage and cleaning eligible caches. The [cask](Casks/puzz.rb) downloads the matching Intel or Apple silicon ZIP directly from the [v0.2.6 GitHub pre-release](https://github.com/doublelikefish/Puzz/releases/tag/v0.2.6) and checks its SHA-256.
 
 Requires macOS 13 Ventura or later and [Homebrew](https://brew.sh/).
 
