@@ -10,7 +10,7 @@ cask "puzz" do
   desc "Menu bar utility for inspecting disk usage and cleaning idle caches"
   homepage "https://github.com/doublelikefish/Puzz"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Puzz.app"
 
